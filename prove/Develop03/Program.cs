@@ -1,11 +1,10 @@
 using System;
 using System.Collections.Generic;
 
-// ============================================================================
-// The program keeps a small hardcoded library of three scriptures and picks
-// one at random each time it runs, so the user isn't always memorizing the
-// same passage.
-// ============================================================================
+
+// creativity: The program keeps a small hardcoded library of three scriptures and picks
+// one at random each time it runs, so the user isn't always memorizing the same passage.
+
 class Program
 {
     static void Main(string[] args)
