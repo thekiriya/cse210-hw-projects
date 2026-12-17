@@ -1,0 +1,3 @@
+0
+SimpleGoal|Take over the world.|I will reach world domination by 2030|10000|False
+EternalGoal|Prophecy|Fulfill my destiny to rule.|10000
